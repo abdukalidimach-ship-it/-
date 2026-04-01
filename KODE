@@ -1,0 +1,16 @@
+#Код пароль
+secret = "python123"
+pwd = input ("Password : ")
+while pwd != secret :
+    print ("Wrong Password")
+    pwd = input ("Password : ") 
+print ("Ok")
+
+#Кортеж
+data = (4 , 5 ,  6, 6, 6,6, True , 5.6 , 'helo' )
+#data[0] = 5 - NO
+print(data [1:4])
+
+#print(data.count(6))
+#print(len(data))
+print(data)
